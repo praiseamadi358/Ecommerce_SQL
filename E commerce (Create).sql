@@ -17,7 +17,7 @@ StockQuantity INT
 );
 
 --CREATE TABLE Orders (
-order_id INT IDENTITY (1,1)PRIMARY KEY, 
+order_id INT (1,1)PRIMARY KEY, 
 CustomerID INT, 
 order_date DATE,
 total_amount DECIMAL (10,2),
@@ -87,6 +87,7 @@ SELECT c.FullName
 FROM Customers C
 LEFT JOIN Orders o ON c.CustomerID = o.CustomerID
 WHERE o.order_id IS NULL;
+
 
 
 
